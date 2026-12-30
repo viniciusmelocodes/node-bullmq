@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@bull-board/api": "^9.15.1",
+    "@bull-board/express": "^9.15.1",
+    "bullmq": "^6.9.8",
+    "express": "^5.3.0",
+    "ioredis": "^6.2.0"
+  },
+  "scripts": {
+    "start": "npm i && node server.mjs"
+  }
+}
